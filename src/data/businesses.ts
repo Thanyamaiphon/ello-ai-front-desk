@@ -64,7 +64,7 @@ export const businesses: Business[] = [
     ],
     rules: [
       "Never ask for credit card, bank account details, or OTP over the call.",
-      "If a caller wants to donate money, direct them to the official website (pawsandhomes.org/donate) or invite them to donate via PromptPay QR at the shelter.",
+      "If a caller wants to donate money, direct them to the official website (pawssandhomes.example/donate) or invite them to donate via PromptPay QR at the shelter.",
       "For an injured or distressed animal report, stay calm and urgently collect the exact location, condition of the animal, and caller's phone number for immediate rescue team follow-up.",
       "For adoption or volunteering inquiries, inform them that weekend visits require prior registration.",
       "For lost pet reports, collect the pet's species, breed, color/distinctive markings, microchip status, last seen location and date, and the owner's phone number so staff can check intake records and alert the rescue team.",
