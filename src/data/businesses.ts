@@ -56,11 +56,11 @@ export const businesses: Business[] = [
       "Getting here: Accessible via BTS Phra Khanong (Exit 3), followed by a 10-minute taxi or motorcycle taxi ride.",
       "Parking: Free on-site parking is available for up to 15 cars.",
       "In-kind Donations: Accepts unopened pet food (dry/wet), clean towels, blankets, newspapers, and basic pet supplies. Drop-offs are welcome daily during opening hours.",
-      "Financial Donations: Supporters can donate securely via our official website (pawssandhomes.org/donate) or scan the official PromptPay QR code on-site. Official tax-deductible receipts are available upon request.",
+      "Financial Donations: Supporters can donate securely via our official website (pawssandhomes.example/donate) or scan the official PromptPay QR code on-site. Official tax-deductible receipts are available upon request.",
       "Volunteering: Volunteers must be 18 or older. Activities include walking dogs, socializing cats, and helping with shelter cleaning. Registration via our website is required prior to visiting.",
       "Adoption Process: Prospective adopters must fill out a short screening form, visit the shelter on weekends to meet the pet, and pass a basic home-readiness check.",
       "Temporary Fostering Program: Short-term care (typically 2 to 8 weeks) for recovering animals, young puppies/kittens, or pets awaiting permanent adoption. Pawss & Homes provides all essential supplies, food, and veterinary care at no cost to the foster parent.",
-      "Lost Pet Reports: While primarily a shelter for strays, Pawss & Homes logs lost pet reports and checks all newly rescued animals for microchips. Owners can also post missing pet alerts on our official community board (pawsandhomess.org/lost-and-found).",
+      "Lost Pet Reports: While primarily a shelter for strays, Pawss & Homes logs lost pet reports and checks all newly rescued animals for microchips. Owners can also post missing pet alerts on our official community board (pawsandhomess.example/lost-and-found).",
     ],
     rules: [
       "Never ask for credit card, bank account details, or OTP over the call.",
