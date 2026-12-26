@@ -1,7 +1,12 @@
 import { businesses } from "@/data/businesses";
 
 export async function POST(user_message: Request) {
-    const {message, businessId} = await user_message.json();
+        const { history, businessId } = await user_message.json();
+        // keep the last 10 messages, and never let the browser send a "system" role
+        const recent = history.slice(-10).map((m: { role: string; content: string }) => ({
+            role: m.role === "assistant" ? "assistant" : "user",
+            content: String(m.content),
+        }));
 
     const business = businesses.find((b) => b.id === businessId);
         if (!business) {
@@ -30,13 +35,15 @@ export async function POST(user_message: Request) {
             model: "typhoon-v2.5-30b-a3b-instruct",
             messages: [
                 { role: "system", content: systemPrompt },
-                { role: "user", content: message },
+                ...recent,
             ],
             max_tokens: 512,
         })
     });
     if (!response.ok) {
-        return Response.json({reply: "Sorry. We are experiencing a technical issue right now. I'll route your call to our staff."})
+        return Response.json(
+            {reply: "Sorry. We are experiencing a technical issue right now. Please try again in a moment."},
+        {status: 502},);
     }
     const data = await response.json();
     return Response.json({ reply: data.choices[0].message.content });
